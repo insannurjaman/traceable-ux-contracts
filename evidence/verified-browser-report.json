@@ -1,0 +1,131 @@
+{
+  "disclaimer": "Receipts verify guidance retrieval, not truth, browser execution or full accessibility compliance.",
+  "swappedReceiptsRejected": 6,
+  "contracts": [
+    {
+      "fixture": "fixed-modal",
+      "topic": "dialog-focus",
+      "findings": [],
+      "status": "pass",
+      "guidance": {
+        "bundle": "dialog-focus.receipt.json",
+        "receiptId": "qr_9e0f9a941d97470fbe3c45a3",
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-fed71ee4d406cd4d1b71d88e7de40ac5a45f6b186bbabaa50b9de1f04d63703b",
+          "pack": {
+            "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+            "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "fixed-form",
+      "topic": "field-errors",
+      "findings": [],
+      "status": "pass",
+      "guidance": {
+        "bundle": "field-errors.receipt.json",
+        "receiptId": "qr_fb5c586aa29a44e1bf50c66a",
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-a9df4d92d3280a682f012f04d286019c87d6079d4310fc3ed29c259245606927",
+          "pack": {
+            "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+            "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "fixed-retry",
+      "topic": "submit-retry",
+      "findings": [],
+      "status": "pass",
+      "guidance": {
+        "bundle": "submit-retry.receipt.json",
+        "receiptId": "qr_d8a9d5543a51469a92676192",
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-ee164697b9cf7b1577fd68d3c5f635702dc958d3c5253310ef8a2a10ce258048",
+          "pack": {
+            "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+            "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "broken-modal",
+      "topic": "dialog-focus",
+      "findings": [
+        "FOCUS_ENTRY",
+        "FOCUS_ESCAPE",
+        "TAB_SEQUENCE",
+        "FOCUS_RESTORE"
+      ],
+      "status": "fail",
+      "guidance": {
+        "bundle": "dialog-focus.receipt.json",
+        "receiptId": "qr_9e0f9a941d97470fbe3c45a3",
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-fed71ee4d406cd4d1b71d88e7de40ac5a45f6b186bbabaa50b9de1f04d63703b",
+          "pack": {
+            "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+            "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "broken-form",
+      "topic": "field-errors",
+      "findings": [
+        "ERROR_VISIBILITY",
+        "ERROR_ASSOCIATION",
+        "ERROR_FOCUS",
+        "INPUT_LOSS"
+      ],
+      "status": "fail",
+      "guidance": {
+        "bundle": "field-errors.receipt.json",
+        "receiptId": "qr_fb5c586aa29a44e1bf50c66a",
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-a9df4d92d3280a682f012f04d286019c87d6079d4310fc3ed29c259245606927",
+          "pack": {
+            "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+            "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+          }
+        }
+      }
+    },
+    {
+      "fixture": "broken-retry",
+      "topic": "submit-retry",
+      "findings": [
+        "DUPLICATE_DISPATCH",
+        "FAILURE_FEEDBACK",
+        "RETRY_UNAVAILABLE",
+        "INPUT_LOSS",
+        "RETRY_DISPATCH",
+        "UNRESOLVED_PENDING"
+      ],
+      "status": "fail",
+      "guidance": {
+        "bundle": "submit-retry.receipt.json",
+        "receiptId": "qr_d8a9d5543a51469a92676192",
+        "citation": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-ee164697b9cf7b1577fd68d3c5f635702dc958d3c5253310ef8a2a10ce258048",
+          "pack": {
+            "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+            "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "topics": {
+    "dialog-focus": {
+      "query": "modal keyboard focus restoration after dismiss",
+      "objectId": "sha256-719896bf3121ffda0704adac8679689aad06d97000375ad2caf4e342d857732d",
+      "receiptId": "qr_9e0f9a941d97470fbe3c45a3",
+      "verification": true,
+      "bundle": "dialog-focus.receipt.json"
+    },
+    "field-errors": {
+      "query": "failed form submission error association preserved input",
+      "objectId": "sha256-c1db8ba9cedba0508db25a0aff6de79c684125077a07b7fbce612cb40f95d840",
+      "receiptId": "qr_fb5c586aa29a44e1bf50c66a",
+      "verification": true,
+      "bundle": "field-errors.receipt.json"
+    },
+    "submit-retry": {
+      "query": "pending submission duplicate activation retry after failure",
+      "objectId": "sha256-b7e9552d7169b4323393ceed67a5f1af8c60e5a408bde13120ae0243df154aef",
+      "receiptId": "qr_d8a9d5543a51469a92676192",
+      "verification": true,
+      "bundle": "submit-retry.receipt.json"
+    }
+  },
+  "tamperedPackRejected": true
+}

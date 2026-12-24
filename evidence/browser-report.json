@@ -1,0 +1,55 @@
+[
+  {
+    "fixture": "fixed-modal",
+    "topic": "dialog-focus",
+    "findings": [],
+    "status": "pass"
+  },
+  {
+    "fixture": "fixed-form",
+    "topic": "field-errors",
+    "findings": [],
+    "status": "pass"
+  },
+  {
+    "fixture": "fixed-retry",
+    "topic": "submit-retry",
+    "findings": [],
+    "status": "pass"
+  },
+  {
+    "fixture": "broken-modal",
+    "topic": "dialog-focus",
+    "findings": [
+      "FOCUS_ENTRY",
+      "FOCUS_ESCAPE",
+      "TAB_SEQUENCE",
+      "FOCUS_RESTORE"
+    ],
+    "status": "fail"
+  },
+  {
+    "fixture": "broken-form",
+    "topic": "field-errors",
+    "findings": [
+      "ERROR_VISIBILITY",
+      "ERROR_ASSOCIATION",
+      "ERROR_FOCUS",
+      "INPUT_LOSS"
+    ],
+    "status": "fail"
+  },
+  {
+    "fixture": "broken-retry",
+    "topic": "submit-retry",
+    "findings": [
+      "DUPLICATE_DISPATCH",
+      "FAILURE_FEEDBACK",
+      "RETRY_UNAVAILABLE",
+      "INPUT_LOSS",
+      "RETRY_DISPATCH",
+      "UNRESOLVED_PENDING"
+    ],
+    "status": "fail"
+  }
+]

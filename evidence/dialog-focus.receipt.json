@@ -1,0 +1,138 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+    "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_9e0f9a941d97470fbe3c45a3",
+    "createdAt": "2026-12-24T12:41:47.242Z",
+    "imageId": "skills",
+    "byteSha256": "1e9a2b5f4b8512a81ee35a860f9afcb8705b08c8a8fad2b17ef49625aab30185",
+    "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474",
+    "query": "modal keyboard focus restoration after dismiss",
+    "match": "partial",
+    "hitCount": 3,
+    "durationMs": 44,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "modal",
+              "phrase": false
+            },
+            {
+              "text": "keyboard",
+              "phrase": false
+            },
+            {
+              "text": "focus",
+              "phrase": false
+            },
+            {
+              "text": "restoration",
+              "phrase": false
+            },
+            {
+              "text": "dismiss",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-f6594be50d897bb680a04dbb8df22f056700fd00f7a72ab7a6a77556382f94af",
+      "hits": [
+        {
+          "objectId": "sha256-719896bf3121ffda0704adac8679689aad06d97000375ad2caf4e342d857732d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b4cfc9ed03f6f75c46c9ee536b23876ea80fe2aa78a64aedabe368572906b81d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-e552a81f7e061204322fc1881f80eca5b6ac5c65cbab742ab3e067cebbf04528",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-35d4ca113672ca68c40e0a8a827d6b5648f1719faad9e04716a2b6b55141dbac"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-6b857a42898d4c5d96a6a0e5cadf1a27ab3995e3a785581d452cf8889bbc9474",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-f6594be50d897bb680a04dbb8df22f056700fd00f7a72ab7a6a77556382f94af",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-719896bf3121ffda0704adac8679689aad06d97000375ad2caf4e342d857732d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b4cfc9ed03f6f75c46c9ee536b23876ea80fe2aa78a64aedabe368572906b81d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-e552a81f7e061204322fc1881f80eca5b6ac5c65cbab742ab3e067cebbf04528",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-1435b9d24b32524263423b7eb2f62884557cc45de380fc944a3465c16c8f528e"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-719896bf3121ffda0704adac8679689aad06d97000375ad2caf4e342d857732d",
+        "start": 0,
+        "end": 1117
+      },
+      {
+        "objectId": "sha256-b4cfc9ed03f6f75c46c9ee536b23876ea80fe2aa78a64aedabe368572906b81d",
+        "start": 0,
+        "end": 190
+      },
+      {
+        "objectId": "sha256-e552a81f7e061204322fc1881f80eca5b6ac5c65cbab742ab3e067cebbf04528",
+        "start": 0,
+        "end": 923
+      }
+    ]
+  }
+}
