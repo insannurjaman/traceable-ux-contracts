@@ -1,0 +1,19 @@
+{
+  "name": "traceable-ux-contracts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "python3 -m unittest -v",
+    "demo": "python3 demo.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}

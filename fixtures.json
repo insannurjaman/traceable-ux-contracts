@@ -1,0 +1,8 @@
+[
+ {"id":"modal-pass","kind":"dialog","opener":"edit","first":"title","inside":["title","save","cancel"],"tabs":["save","cancel","title"],"reverse":["cancel","save","title"],"expected":["save","cancel","title"],"expected_reverse":["cancel","save","title"],"restored":"edit","expected_restore":"edit"},
+ {"id":"modal-fail","kind":"dialog","opener":"edit","first":"outside","inside":["title","save","cancel"],"tabs":["save","outside","title"],"reverse":["cancel","save","title"],"expected":["save","cancel","title"],"expected_reverse":["cancel","save","title"],"restored":"body","expected_restore":"edit"},
+ {"id":"form-pass","kind":"form","invalid":["postal","email"],"visible":["postal","email"],"associated":["postal","email"],"focus":"summary","expected_focus":"summary","preserved":true,"cleared":true},
+ {"id":"form-fail","kind":"form","invalid":["postal","email"],"visible":["postal"],"associated":["postal"],"focus":"body","expected_focus":"summary","preserved":false,"cleared":false},
+ {"id":"retry-pass","kind":"retry","initial_dispatches":1,"duplicate_dispatches":1,"failed_feedback":true,"retry_enabled":true,"preserved":true,"after_retry_dispatches":2,"resolved":true},
+ {"id":"retry-fail","kind":"retry","initial_dispatches":1,"duplicate_dispatches":2,"failed_feedback":false,"retry_enabled":false,"preserved":false,"after_retry_dispatches":3,"resolved":false}
+]
